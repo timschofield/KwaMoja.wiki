@@ -32,6 +32,7 @@ Additional code has been added to the GLAccounts.php script that create new glto
 
 ## Reports
 Reports and inquiries that currently get their balances from the chartdetails table need to have the SQL rewritten to instead get the totals from the gltotals table. These scripts are:
+
 AnalysisHorizontalIncome.php
 
 AnalysisHorizontalPosition.php
@@ -78,6 +79,7 @@ Z_UpdateChartDetailsBFwd.php
 
 Some of these scripts just need small changes, others need more major changes, but all seem to have a performance improvement, though the difference is small.
 The scripts that currently include the GLPostings.php script can have that include remove. This has a significant performance gain especially on large datasets. The scripts are:
+
 AnalysisHorizontalIncome.php
 
 AnalysisHorizontalPosition.php
